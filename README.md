@@ -18,6 +18,5 @@ brew install --cask claude-buddy
 | [tailyard](https://github.com/shivamsingh262/tailyard) | cask | One terminal for your local dev stack: logs, HTTP traffic, browser console and Redis queues |
 | [claude-buddy](https://github.com/shivamsingh262/claude-buddy) | cask | A desktop character that shows what your Claude Code sessions are doing (macOS 14+) |
 
-tailyard's cask is updated automatically by its release workflow, so
-`brew upgrade` picks up new versions. Claude Buddy's cask is updated by hand
-from each release run's summary.
+Casks in this tap are updated automatically by each project's release
+workflow, so `brew upgrade` picks up new versions.

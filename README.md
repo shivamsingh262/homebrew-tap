@@ -5,15 +5,10 @@ Homebrew tap for shivamsingh262's tools. tailyard works on macOS and Linux; Clau
 ## Install
 
 ```sh
-brew install shivamsingh262/tap/tailyard
-brew install --cask shivamsingh262/tap/claude-buddy
-```
-
-Or tap once, then install by name:
-
-```sh
 brew tap shivamsingh262/tap
+brew trust shivamsingh262/tap   # Homebrew 7 and later only load casks from trusted taps
 brew install tailyard
+brew install --cask claude-buddy
 ```
 
 ## Available tools
